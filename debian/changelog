@@ -1,3 +1,9 @@
+luv-icon-theme (0.9.3) nitrux; urgency=medium
+
+  * Add 16 px emblems and icons for squiddy.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Wed, 11 Nov 2026 19:27:00 -0600
+
 luv-icon-theme (0.9.2) nitrux; urgency=medium
 
   * Add 16 px icon.

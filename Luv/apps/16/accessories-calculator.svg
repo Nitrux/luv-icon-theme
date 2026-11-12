@@ -2,20 +2,20 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    width="16"
    height="16"
    viewBox="0 0 16 16"
    id="svg2"
    version="1.1"
-   inkscape:version="0.92.3 (unknown)"
-   sodipodi:docname="kcalc.svg">
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="accessories-calculator.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
   <defs
      id="defs3051">
     <style
@@ -34,7 +34,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="77"
-     inkscape:cx="8"
+     inkscape:cx="8.0064935"
      inkscape:cy="8"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -45,20 +45,25 @@
      showguides="true"
      inkscape:guide-bbox="true"
      inkscape:window-width="2560"
-     inkscape:window-height="1384"
+     inkscape:window-height="1440"
      inkscape:window-x="0"
-     inkscape:window-y="32"
+     inkscape:window-y="0"
      inkscape:window-maximized="1"
      fit-margin-top="0"
      fit-margin-left="0"
      fit-margin-right="0"
-     fit-margin-bottom="0">
+     fit-margin-bottom="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1">
     <inkscape:grid
        type="xygrid"
        id="grid4136"
        empspacing="2"
        originx="-3"
-       originy="-3.0000174" />
+       originy="-3.0000174"
+       spacingy="1"
+       spacingx="1"
+       units="px" />
     <sodipodi:guide
        position="0,14.999983"
        orientation="0,1"
@@ -106,9 +111,11 @@
      id="layer1"
      transform="translate(-3,-1033.3622)">
     <path
-       style="fill:currentColor;fill-opacity:1;stroke:none" class="ColorScheme-Text"
-       d="M 5 2 C 3.8919807 2 3 2.8919807 3 4 L 3 13 C 3 14.108019 3.8919807 15 5 15 L 11 15 C 12.108019 15 13 14.108019 13 13 L 13 4 C 13 2.8919807 12.108019 2 11 2 L 5 2 z M 5 3 L 11 3 C 11.554019 3 12 3.4459807 12 4 L 12 13 C 12 13.554019 11.554019 14 11 14 L 5 14 C 4.4459807 14 4 13.554019 4 13 L 4 4 C 4 3.4459807 4.4459807 3 5 3 z M 6 4 C 5.4459834 4 5 4.4459834 5 5 L 5 6 C 5 6.5540166 5.4459834 7 6 7 L 10 7 C 10.554017 7 11 6.5540166 11 6 L 11 5 C 11 4.4459834 10.554017 4 10 4 L 6 4 z M 6 5 L 10 5 L 10 6 L 6 6 L 6 5 z M 5 9 L 5 10 L 7 10 L 7 9 L 5 9 z M 9 9 L 9 10 L 11 10 L 11 9 L 9 9 z M 5 11 L 5 12 L 7 12 L 7 11 L 5 11 z M 9 11 L 9 12 L 10 12 L 10 13 L 11 13 L 11 12 L 11 11 L 9 11 z "
+       style="fill:currentColor;fill-opacity:1;stroke:none"
+       class="ColorScheme-Text"
+       d="M 5,2 C 3.8919807,2 3,2.8919807 3,4 v 7.999983 c 0,1.108019 0.8919807,2 2,2 h 6 c 1.108019,0 2,-0.891981 2,-2 V 4 C 13,2.8919807 12.108019,2 11,2 Z m 0,1 h 6 c 0.554019,0 1,0.4459807 1,1 v 7.999983 c 0,0.554019 -0.445981,1 -1,1 H 5 c -0.5540193,0 -1,-0.445981 -1,-1 V 4 C 4,3.4459807 4.4459807,3 5,3 Z M 6,4 C 5.4459834,4 5,4.4459834 5,5 v 1 c 0,0.5540166 0.4459834,1 1,1 h 4 c 0.554017,0 1,-0.4459834 1,-1 V 5 C 11,4.4459834 10.554017,4 10,4 Z m 0,1 h 4 V 6 H 6 Z M 5,7.9999826 v 1 h 2 v -1 z m 4,0 v 1 h 2 v -1 z m -4,2 V 10.999983 H 7 V 9.9999826 Z m 4,0 v 1.0000004 h 1 v 1 h 1 v -1 -1.0000004 z"
        transform="translate(3,1033.3622)"
-       id="rect822" />
+       id="rect822"
+       sodipodi:nodetypes="ssssssssssssssssssssssssssscccccccccccccccccccccccccccc" />
   </g>
 </svg>
