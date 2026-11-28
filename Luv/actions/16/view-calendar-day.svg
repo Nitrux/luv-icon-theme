@@ -2,30 +2,30 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    width="16"
    height="16"
    viewBox="0 0 16 16"
    id="svg2"
    version="1.1"
-   inkscape:version="0.91 r13725"
-   sodipodi:docname="view-calendar.svg">
-<defs
-    id="defs3051">
-<style
-    type="text/css"
-    id="current-color-scheme">
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="view-calendar-day.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs3051">
+    <style
+       type="text/css"
+       id="current-color-scheme">
     .ColorScheme-Text {
     color:#4d4d4d;
     }
     </style>
-</defs>
+  </defs>
   <sodipodi:namedview
      id="base"
      pagecolor="#ffffff"
@@ -33,9 +33,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="52.8125"
-     inkscape:cx="8.9940831"
-     inkscape:cy="7.6591716"
+     inkscape:zoom="26.40625"
+     inkscape:cx="-0.85207101"
+     inkscape:cy="9.2781065"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
@@ -44,45 +44,54 @@
      borderlayer="true"
      showguides="true"
      inkscape:guide-bbox="true"
-     inkscape:window-width="2560"
-     inkscape:window-height="1014"
+     inkscape:window-width="1266"
+     inkscape:window-height="1296"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
      fit-margin-top="0"
      fit-margin-left="0"
      fit-margin-right="0"
-     fit-margin-bottom="0">
+     fit-margin-bottom="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1">
     <inkscape:grid
        type="xygrid"
        id="grid4136"
        empspacing="2"
        originx="-3"
-       originy="-3.0000174" />
+       originy="-3.0000174"
+       spacingy="1"
+       spacingx="1"
+       units="px" />
     <sodipodi:guide
        position="0,14.999983"
        orientation="0,1"
        id="guide4140"
        inkscape:label="Icon Max Height"
-       inkscape:color="rgb(233,30,99)" />
+       inkscape:color="rgb(233,30,99)"
+       inkscape:locked="false" />
     <sodipodi:guide
        position="0,0.9999826"
        orientation="0,1"
        id="guide4142"
        inkscape:label="Icon Baseline"
-       inkscape:color="rgb(233,30,99)" />
+       inkscape:color="rgb(233,30,99)"
+       inkscape:locked="false" />
     <sodipodi:guide
        position="8,-1.74e-05"
        orientation="1,0"
        id="guide4144"
        inkscape:label="Center Vertical"
-       inkscape:color="rgb(221,44,0)" />
+       inkscape:color="rgb(221,44,0)"
+       inkscape:locked="false" />
     <sodipodi:guide
        position="17,7.9999826"
        orientation="0,1"
        id="guide4146"
        inkscape:label="Center Horizontal"
-       inkscape:color="rgb(221,44,0)" />
+       inkscape:color="rgb(221,44,0)"
+       inkscape:locked="false" />
   </sodipodi:namedview>
   <metadata
      id="metadata7">
@@ -102,10 +111,13 @@
      id="layer1"
      transform="translate(-3,-1033.3622)">
     <path
-       style="fill:currentColor;fill-opacity:1;stroke:none" class="ColorScheme-Text"
-       d="m 7,1035.3622 0,1 c -1.1080193,0 -2,0.892 -2,2 l 0,7 c 0,1.108 0.8919807,2 2,2 l 8,0 c 1.108019,0 2,-0.892 2,-2 l 0,-7 c 0,-1.108 -0.891981,-2 -2,-2 l 0,-1 -2,0 0,1 -4,0 0,-1 z m -1,4 10,0 0,6 c 0,0.554 -0.445981,1 -1,1 l -8,0 c -0.5540193,0 -1,-0.446 -1,-1 z m 1,1 0,2 2,0 0,-2 z"
        id="rect3215"
-       inkscape:connector-curvature="0"
-       sodipodi:nodetypes="ccsssssscccccccccsssscccccc" />
+       style="fill:currentColor;fill-opacity:1;stroke:none"
+       class="ColorScheme-Text"
+       d="M 7 1035.3622 L 7 1036.3622 C 5.891981 1036.3622 5 1037.2542 5 1038.3622 L 5 1040.3622 L 6 1040.3622 L 6 1039.3622 L 16 1039.3622 L 16 1045.3622 C 16 1045.9162 15.554019 1046.3622 15 1046.3622 L 11 1046.3622 L 11 1047.3622 L 15 1047.3622 C 16.108019 1047.3622 17 1046.4702 17 1045.3622 L 17 1038.3622 C 17 1037.2542 16.108019 1036.3622 15 1036.3622 L 15 1035.3622 L 13 1035.3622 L 13 1036.3622 L 9 1036.3622 L 9 1035.3622 L 7 1035.3622 z M 13 1040.3622 L 13 1042.3622 L 15 1042.3622 L 15 1040.3622 L 13 1040.3622 z " />
+    <path
+       style="color:#4d4d4d;fill:currentColor;fill-opacity:1;stroke:none"
+       d="m 6.0059,1043.7958 c -0.043,0.3051 0.2118,0.6219 0.5723,0.5664 H 8.004 v 2.4981 c 0,0.2096 0.1267,0.3864 0.3085,0.4609 0.058,0.024 0.1225,0.039 0.1895,0.039 0.068,-5e-4 0.1315,-0.014 0.1895,-0.039 C 8.8733,1047.2462 9,1047.0699 9,1046.8603 v -2.4981 h 1.4258 c 0.4804,0.074 0.7711,-0.5147 0.4219,-0.8535 l -1.9707,-1.9765 -0.022,-0.022 c -0.018,-0.018 -0.041,-0.026 -0.061,-0.041 -0.032,-0.024 -0.061,-0.051 -0.098,-0.066 -0.041,-0.018 -0.085,-0.023 -0.1289,-0.029 -0.022,0 -0.041,-0.014 -0.064,-0.014 -0.024,10e-5 -0.043,0.011 -0.064,0.014 -0.044,0.01 -0.088,0.012 -0.1289,0.029 -0.037,0.016 -0.066,0.042 -0.098,0.066 -0.02,0.015 -0.046,0.023 -0.062,0.041 l -0.02,0.022 -1.9726,1.9765 c -0.088,0.085 -0.1345,0.1855 -0.1485,0.2871 z"
+       id="path1" />
   </g>
 </svg>

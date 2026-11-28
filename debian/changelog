@@ -1,3 +1,9 @@
+luv-icon-theme (0.9.5) nitrux; urgency=medium
+
+  * Add 16 px icons for agenda.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Tue, 24 Nov 2026 02:10:00 -0600
+
 luv-icon-theme (0.9.4) nitrux; urgency=medium
 
   * Add 16 px gpu icon.
