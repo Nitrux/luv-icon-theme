@@ -1,3 +1,9 @@
+luv-icon-theme (0.9.6) nitrux; urgency=medium
+
+  * Use correct icons for onward and remove unused icons.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Sun, 29 Nov 2026 01:51:00 -0600
+
 luv-icon-theme (0.9.5) nitrux; urgency=medium
 
   * Add 16 px icons for agenda.
