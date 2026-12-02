@@ -1,3 +1,9 @@
+luv-icon-theme (0.9.7) nitrux; urgency=medium
+
+  * Add icon for vxm.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Wed, 02 Dec 2026 08:54:00 -0600
+
 luv-icon-theme (0.9.6) nitrux; urgency=medium
 
   * Use correct icons for onward and remove unused icons.
