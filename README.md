@@ -17,16 +17,16 @@ cd luv-icon-theme
 * Install system-wide:
 
 ```sh
-sudo cp -r Luv /usr/share/icons/
-sudo cp -r Wallpapers/* /usr/share/wallpapers/
+sudo cp -R Luv /usr/share/icons/
+sudo cp -R Wallpapers/* /usr/share/wallpapers/
 ```
 
 * Install for your user only:
 
 ```sh
 mkdir -p ~/.local/share/icons ~/.local/share/wallpapers
-cp -r Luv ~/.local/share/icons/
-cp -r Wallpapers/* ~/.local/share/wallpapers/
+cp -R Luv ~/.local/share/icons/
+cp -R Wallpapers/* ~/.local/share/wallpapers/
 ```
 
 # Licensing
