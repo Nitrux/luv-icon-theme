@@ -1,6 +1,7 @@
 luv-icon-theme (0.9.8) nitrux; urgency=medium
 
   * Add icon for valenz.
+  * Add mime icon for ISO files.
 
  -- Uri Herrera <uri_herrera@nxos.org>  Tue, 15 Dec 2026 22:56:00 -0600
 
