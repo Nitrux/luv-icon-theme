@@ -1,3 +1,10 @@
+luv-icon-theme (0.9.9) nitrux; urgency=medium
+
+  * Add 16-pixel action icons for arrows, circles, freehand drawing,
+    highlighting, and rectangles.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Mon, 21 Dec 2026 08:44:09 -0600
+
 luv-icon-theme (0.9.8) nitrux; urgency=medium
 
   * Add icon for valenz.
