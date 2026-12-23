@@ -1,3 +1,10 @@
+luv-icon-theme (0.9.11) nitrux; urgency=medium
+
+  * Add icon for appfinder.
+  * Remove duplicate style tag in agenda-sidebar-year.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Tue, 22 Dec 2026 22:28:06 -0600
+
 luv-icon-theme (0.9.10) nitrux; urgency=medium
 
   * Link the 64-pixel application/vnd.efi.iso icon to the CD image icon.
