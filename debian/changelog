@@ -3,6 +3,7 @@ luv-icon-theme (0.9.11) nitrux; urgency=medium
   * Add f-droid icon for appfinder.
   * Add izzyondroid icon for appfinder.
   * Remove duplicate style tag in agenda-sidebar-year.
+  * Add mimetype icon for application/vnd.microsoft.portable-executable.
 
  -- Uri Herrera <uri_herrera@nxos.org>  Tue, 22 Dec 2026 22:28:06 -0600
 
