@@ -1,3 +1,9 @@
+luv-icon-theme (0.9.13) nitrux; urgency=medium
+
+  * Add the 32px dialog-ok icon and move the 16px icon from actions to status.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Fri, 25 Dec 2026 17:48:00 -0600
+
 luv-icon-theme (0.9.12) nitrux; urgency=medium
 
   * Add the 16px Fling application icon for MauiKit Share.
