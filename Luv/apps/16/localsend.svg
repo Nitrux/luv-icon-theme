@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="16"
+   height="16"
+   viewBox="0 0 16 16"
+   id="svg2"
+   version="1.1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="localsend.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs3051">
+    <style
+       type="text/css"
+       id="current-color-scheme">
+    .ColorScheme-Text {
+    color:#4d4d4d;
+    }
+    </style>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="38.5"
+     inkscape:cx="6.5714286"
+     inkscape:cy="8"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="true"
+     units="px"
+     inkscape:showpageshadow="false"
+     borderlayer="true"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:window-width="1553"
+     inkscape:window-height="1296"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:grid
+       type="xygrid"
+       id="grid4136"
+       empspacing="2"
+       originx="-3"
+       originy="-3.0000174"
+       spacingy="1"
+       spacingx="1"
+       units="px" />
+    <sodipodi:guide
+       position="0,14.999983"
+       orientation="0,1"
+       id="guide4140"
+       inkscape:label="Icon Max Height"
+       inkscape:color="rgb(233,30,99)"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="0,0.9999826"
+       orientation="0,1"
+       id="guide4142"
+       inkscape:label="Icon Baseline"
+       inkscape:color="rgb(233,30,99)"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="8,-1.74e-05"
+       orientation="1,0"
+       id="guide4144"
+       inkscape:label="Center Vertical"
+       inkscape:color="rgb(221,44,0)"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="17,7.9999826"
+       orientation="0,1"
+       id="guide4146"
+       inkscape:label="Center Horizontal"
+       inkscape:color="rgb(221,44,0)"
+       inkscape:locked="false" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-3,-1033.3622)">
+    <path
+       id="rect822"
+       style="fill:currentColor;fill-opacity:1;stroke:none"
+       class="ColorScheme-Text"
+       d="M 4.25 8 a 3.75 3.75 0 1 0 7.5 0 a 3.75 3.75 0 1 0 -7.5 0 Z M 6.05 1.277 A 7 7 0 0 1 9.95 1.277 Q 9.7 2.28 8.75 2.1 Q 8.0 2.0 7.25 2.1 Q 6.3 2.28 6.05 1.277 Z M 11.375 1.867 A 7 7 0 0 1 14.133 4.625 Q 13.247 5.157 12.702 4.358 Q 12.243 3.757 11.642 3.298 Q 10.843 2.753 11.375 1.867 Z M 14.723 6.05 A 7 7 0 0 1 14.723 9.95 Q 13.72 9.7 13.9 8.75 Q 14.0 8.0 13.9 7.25 Q 13.72 6.3 14.723 6.05 Z M 14.133 11.375 A 7 7 0 0 1 11.375 14.133 Q 10.843 13.247 11.642 12.702 Q 12.243 12.243 12.702 11.642 Q 13.247 10.843 14.133 11.375 Z M 9.95 14.723 A 7 7 0 0 1 6.05 14.723 Q 6.3 13.72 7.25 13.9 Q 8.0 14.0 8.75 13.9 Q 9.7 13.72 9.95 14.723 Z M 4.625 14.133 A 7 7 0 0 1 1.867 11.375 Q 2.753 10.843 3.298 11.642 Q 3.757 12.243 4.358 12.702 Q 5.157 13.247 4.625 14.133 Z M 1.277 9.95 A 7 7 0 0 1 1.277 6.05 Q 2.28 6.3 2.1 7.25 Q 2.0 8.0 2.1 8.75 Q 2.28 9.7 1.277 9.95 Z M 1.867 4.625 A 7 7 0 0 1 4.625 1.867 Q 5.157 2.753 4.358 3.298 Q 3.757 3.757 3.298 4.358 Q 2.753 5.157 1.867 4.625 Z"
+       transform="translate(3,1033.3622)" />
+  </g>
+</svg>

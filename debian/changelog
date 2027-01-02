@@ -1,3 +1,9 @@
+luv-icon-theme (0.9.15) nitrux; urgency=medium
+
+  * Add the 16px LocalSend application icon.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Fri, 01 Jan 2027 21:22:58 -0600
+
 luv-icon-theme (0.9.14) nitrux; urgency=medium
 
   * Add a 16px Waydroid sidebar icon for Maui Settings.
